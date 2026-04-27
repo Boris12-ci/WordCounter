@@ -1,0 +1,3 @@
+Java est un langage de programmation.
+Il est utilisé dans de nombreux projets.
+Ce programme compte le nombre de mots.
